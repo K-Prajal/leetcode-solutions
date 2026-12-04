@@ -1,2 +1,21 @@
-# leetcode-solutions
-Structured Data Structures &amp; Algorithms (DSA) solutions in Python with time/space complexity analysis and pattern-based notes for technical interview preparation.
+# LeetCode DSA Solutions (Python)
+
+A structured collection of my accepted Data Structures & Algorithms solutions on LeetCode, written in Python. Each solution includes problem notes, approach breakdowns, and time/space complexity analysis as part of my technical interview preparation.
+
+## Core Focus Areas
+- **Arrays & Hashing**
+- **Two Pointers & Sliding Window**
+- **Stacks, Queues & Linked Lists**
+- **Binary Search & Trees**
+- **Recursion, Backtracking & Dynamic Programming**
+- **Graphs & Greedy Algorithms**
+
+## Repository Structure
+Solutions are automatically synced upon acceptance and organized by problem number and title, containing:
+- `README.md` — Original problem statement and constraints
+- `solution.py` — Clean, optimal Python implementation
+
+## Goals
+- Build consistent daily problem-solving habits
+- Master brute-force-to-optimal trade-offs and edge-case handling
+- Maintain clean, readable, production-style Python code
