@@ -19,3 +19,15 @@ Solutions are automatically synced upon acceptance and organized by problem numb
 - Build consistent daily problem-solving habits
 - Master brute-force-to-optimal trade-offs and edge-case handling
 - Maintain clean, readable, production-style Python code
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0001-two-sum](https://github.com/K-Prajal/leetcode-solutions/tree/main/0001-two-sum/) | Easy |
+## Hash Table
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0001-two-sum](https://github.com/K-Prajal/leetcode-solutions/tree/main/0001-two-sum/) | Easy |
+<!---LeetCode Topics End-->
