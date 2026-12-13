@@ -62,6 +62,7 @@ Solutions are automatically synced upon acceptance and organized by problem numb
 | [0012-integer-to-roman](https://github.com/K-Prajal/leetcode-solutions/tree/main/0012-integer-to-roman/) | Medium |
 | [0013-roman-to-integer](https://github.com/K-Prajal/leetcode-solutions/tree/main/0013-roman-to-integer/) | Easy |
 | [0014-longest-common-prefix](https://github.com/K-Prajal/leetcode-solutions/tree/main/0014-longest-common-prefix/) | Easy |
+| [1844-replace-all-digits-with-characters](https://github.com/K-Prajal/leetcode-solutions/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
