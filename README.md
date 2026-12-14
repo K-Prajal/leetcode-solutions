@@ -26,6 +26,7 @@ Solutions are automatically synced upon acceptance and organized by problem numb
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/K-Prajal/leetcode-solutions/tree/main/0001-two-sum/) | Easy |
+| [0004-median-of-two-sorted-arrays](https://github.com/K-Prajal/leetcode-solutions/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
 | [0014-longest-common-prefix](https://github.com/K-Prajal/leetcode-solutions/tree/main/0014-longest-common-prefix/) | Easy |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/K-Prajal/leetcode-solutions/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 ## Hash Table
@@ -90,4 +91,12 @@ Solutions are automatically synced upon acceptance and organized by problem numb
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/K-Prajal/leetcode-solutions/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
+## Binary Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/K-Prajal/leetcode-solutions/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
+## Divide and Conquer
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/K-Prajal/leetcode-solutions/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
 <!---LeetCode Topics End-->
