@@ -4,13 +4,18 @@ class Solution:
         max_water = 0
 
         while left < right:
+            h_left, h_right = height[left], height[right]
             width = right - left
-            current_height = min(height[left], height[right])
-            max_water = max(max_water, width * current_height)
 
-            if height[left] < height[right]:
+            if h_left < h_right:
+                area = width * h_left
+                if area > max_water:
+                    max_water = area
                 left += 1
             else:
+                area = width * h_right
+                if area > max_water:
+                    max_water = area
                 right -= 1
 
         return max_water
