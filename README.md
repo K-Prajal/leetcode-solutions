@@ -31,6 +31,7 @@ Solutions are automatically synced upon acceptance and organized by problem numb
 | [0014-longest-common-prefix](https://github.com/K-Prajal/leetcode-solutions/tree/main/0014-longest-common-prefix/) | Easy |
 | [0015-3sum](https://github.com/K-Prajal/leetcode-solutions/tree/main/0015-3sum/) | Medium |
 | [0016-3sum-closest](https://github.com/K-Prajal/leetcode-solutions/tree/main/0016-3sum-closest/) | Medium |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/K-Prajal/leetcode-solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/K-Prajal/leetcode-solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/K-Prajal/leetcode-solutions/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/K-Prajal/leetcode-solutions/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
@@ -73,6 +74,7 @@ Solutions are automatically synced upon acceptance and organized by problem numb
 | [0014-longest-common-prefix](https://github.com/K-Prajal/leetcode-solutions/tree/main/0014-longest-common-prefix/) | Easy |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/K-Prajal/leetcode-solutions/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
 | [1844-replace-all-digits-with-characters](https://github.com/K-Prajal/leetcode-solutions/tree/main/1844-replace-all-digits-with-characters/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/K-Prajal/leetcode-solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -84,6 +86,7 @@ Solutions are automatically synced upon acceptance and organized by problem numb
 | [0011-container-with-most-water](https://github.com/K-Prajal/leetcode-solutions/tree/main/0011-container-with-most-water/) | Medium |
 | [0015-3sum](https://github.com/K-Prajal/leetcode-solutions/tree/main/0015-3sum/) | Medium |
 | [0016-3sum-closest](https://github.com/K-Prajal/leetcode-solutions/tree/main/0016-3sum-closest/) | Medium |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/K-Prajal/leetcode-solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
