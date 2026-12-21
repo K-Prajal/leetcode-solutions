@@ -78,6 +78,7 @@ Solutions are automatically synced upon acceptance and organized by problem numb
 | [0017-letter-combinations-of-a-phone-number](https://github.com/K-Prajal/leetcode-solutions/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
 | [1844-replace-all-digits-with-characters](https://github.com/K-Prajal/leetcode-solutions/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/K-Prajal/leetcode-solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/K-Prajal/leetcode-solutions/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -97,6 +98,7 @@ Solutions are automatically synced upon acceptance and organized by problem numb
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/K-Prajal/leetcode-solutions/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0010-regular-expression-matching](https://github.com/K-Prajal/leetcode-solutions/tree/main/0010-regular-expression-matching/) | Hard |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/K-Prajal/leetcode-solutions/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/K-Prajal/leetcode-solutions/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/K-Prajal/leetcode-solutions/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 ## Manacher
