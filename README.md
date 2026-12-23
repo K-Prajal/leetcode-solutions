@@ -81,6 +81,7 @@ Solutions are automatically synced upon acceptance and organized by problem numb
 | [0014-longest-common-prefix](https://github.com/K-Prajal/leetcode-solutions/tree/main/0014-longest-common-prefix/) | Easy |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/K-Prajal/leetcode-solutions/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
 | [0020-valid-parentheses](https://github.com/K-Prajal/leetcode-solutions/tree/main/0020-valid-parentheses/) | Easy |
+| [0022-generate-parentheses](https://github.com/K-Prajal/leetcode-solutions/tree/main/0022-generate-parentheses/) | Medium |
 | [1844-replace-all-digits-with-characters](https://github.com/K-Prajal/leetcode-solutions/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/K-Prajal/leetcode-solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/K-Prajal/leetcode-solutions/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
@@ -105,6 +106,7 @@ Solutions are automatically synced upon acceptance and organized by problem numb
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/K-Prajal/leetcode-solutions/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0010-regular-expression-matching](https://github.com/K-Prajal/leetcode-solutions/tree/main/0010-regular-expression-matching/) | Hard |
+| [0022-generate-parentheses](https://github.com/K-Prajal/leetcode-solutions/tree/main/0022-generate-parentheses/) | Medium |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/K-Prajal/leetcode-solutions/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/K-Prajal/leetcode-solutions/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2262-total-appeal-of-a-string](https://github.com/K-Prajal/leetcode-solutions/tree/main/2262-total-appeal-of-a-string/) | Hard |
@@ -158,6 +160,7 @@ Solutions are automatically synced upon acceptance and organized by problem numb
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/K-Prajal/leetcode-solutions/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
+| [0022-generate-parentheses](https://github.com/K-Prajal/leetcode-solutions/tree/main/0022-generate-parentheses/) | Medium |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -171,6 +174,7 @@ Solutions are automatically synced upon acceptance and organized by problem numb
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/K-Prajal/leetcode-solutions/tree/main/0020-valid-parentheses/) | Easy |
+| [0022-generate-parentheses](https://github.com/K-Prajal/leetcode-solutions/tree/main/0022-generate-parentheses/) | Medium |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
