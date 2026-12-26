@@ -37,6 +37,7 @@ Solutions are automatically synced upon acceptance and organized by problem numb
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/K-Prajal/leetcode-solutions/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2104-sum-of-subarray-ranges](https://github.com/K-Prajal/leetcode-solutions/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/K-Prajal/leetcode-solutions/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/K-Prajal/leetcode-solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/K-Prajal/leetcode-solutions/tree/main/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -48,6 +49,7 @@ Solutions are automatically synced upon acceptance and organized by problem numb
 | [0017-letter-combinations-of-a-phone-number](https://github.com/K-Prajal/leetcode-solutions/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
 | [2262-total-appeal-of-a-string](https://github.com/K-Prajal/leetcode-solutions/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/K-Prajal/leetcode-solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/K-Prajal/leetcode-solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -159,6 +161,7 @@ Solutions are automatically synced upon acceptance and organized by problem numb
 | [0016-3sum-closest](https://github.com/K-Prajal/leetcode-solutions/tree/main/0016-3sum-closest/) | Medium |
 | [0018-4sum](https://github.com/K-Prajal/leetcode-solutions/tree/main/0018-4sum/) | Medium |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/K-Prajal/leetcode-solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/K-Prajal/leetcode-solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -198,4 +201,8 @@ Solutions are automatically synced upon acceptance and organized by problem numb
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/K-Prajal/leetcode-solutions/tree/main/0023-merge-k-sorted-lists/) | Hard |
+## Simulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3842-toggle-light-bulbs](https://github.com/K-Prajal/leetcode-solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 <!---LeetCode Topics End-->
