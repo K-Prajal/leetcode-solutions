@@ -69,6 +69,7 @@ Solutions are automatically synced upon acceptance and organized by problem numb
 | [0012-integer-to-roman](https://github.com/K-Prajal/leetcode-solutions/tree/main/0012-integer-to-roman/) | Medium |
 | [0013-roman-to-integer](https://github.com/K-Prajal/leetcode-solutions/tree/main/0013-roman-to-integer/) | Easy |
 | [0319-bulb-switcher](https://github.com/K-Prajal/leetcode-solutions/tree/main/0319-bulb-switcher/) | Medium |
+| [3894-traffic-signal-color](https://github.com/K-Prajal/leetcode-solutions/tree/main/3894-traffic-signal-color/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -95,6 +96,7 @@ Solutions are automatically synced upon acceptance and organized by problem numb
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/K-Prajal/leetcode-solutions/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2262-total-appeal-of-a-string](https://github.com/K-Prajal/leetcode-solutions/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/K-Prajal/leetcode-solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+| [3894-traffic-signal-color](https://github.com/K-Prajal/leetcode-solutions/tree/main/3894-traffic-signal-color/) | Easy |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -211,4 +213,5 @@ Solutions are automatically synced upon acceptance and organized by problem numb
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3842-toggle-light-bulbs](https://github.com/K-Prajal/leetcode-solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
+| [3894-traffic-signal-color](https://github.com/K-Prajal/leetcode-solutions/tree/main/3894-traffic-signal-color/) | Easy |
 <!---LeetCode Topics End-->
