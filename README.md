@@ -61,6 +61,7 @@ Solutions are automatically synced upon acceptance and organized by problem numb
 | [0021-merge-two-sorted-lists](https://github.com/K-Prajal/leetcode-solutions/tree/main/0021-merge-two-sorted-lists/) | Easy |
 | [0023-merge-k-sorted-lists](https://github.com/K-Prajal/leetcode-solutions/tree/main/0023-merge-k-sorted-lists/) | Hard |
 | [0024-swap-nodes-in-pairs](https://github.com/K-Prajal/leetcode-solutions/tree/main/0024-swap-nodes-in-pairs/) | Medium |
+| [0025-reverse-nodes-in-k-group](https://github.com/K-Prajal/leetcode-solutions/tree/main/0025-reverse-nodes-in-k-group/) | Hard |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -78,6 +79,7 @@ Solutions are automatically synced upon acceptance and organized by problem numb
 | [0010-regular-expression-matching](https://github.com/K-Prajal/leetcode-solutions/tree/main/0010-regular-expression-matching/) | Hard |
 | [0021-merge-two-sorted-lists](https://github.com/K-Prajal/leetcode-solutions/tree/main/0021-merge-two-sorted-lists/) | Easy |
 | [0024-swap-nodes-in-pairs](https://github.com/K-Prajal/leetcode-solutions/tree/main/0024-swap-nodes-in-pairs/) | Medium |
+| [0025-reverse-nodes-in-k-group](https://github.com/K-Prajal/leetcode-solutions/tree/main/0025-reverse-nodes-in-k-group/) | Hard |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
