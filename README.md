@@ -70,6 +70,7 @@ Solutions are automatically synced upon acceptance and organized by problem numb
 | [0009-palindrome-number](https://github.com/K-Prajal/leetcode-solutions/tree/main/0009-palindrome-number/) | Easy |
 | [0012-integer-to-roman](https://github.com/K-Prajal/leetcode-solutions/tree/main/0012-integer-to-roman/) | Medium |
 | [0013-roman-to-integer](https://github.com/K-Prajal/leetcode-solutions/tree/main/0013-roman-to-integer/) | Easy |
+| [0029-divide-two-integers](https://github.com/K-Prajal/leetcode-solutions/tree/main/0029-divide-two-integers/) | Medium |
 | [0319-bulb-switcher](https://github.com/K-Prajal/leetcode-solutions/tree/main/0319-bulb-switcher/) | Medium |
 | [3894-traffic-signal-color](https://github.com/K-Prajal/leetcode-solutions/tree/main/3894-traffic-signal-color/) | Easy |
 ## Recursion
@@ -221,4 +222,8 @@ Solutions are automatically synced upon acceptance and organized by problem numb
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/K-Prajal/leetcode-solutions/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
+## Bit Manipulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0029-divide-two-integers](https://github.com/K-Prajal/leetcode-solutions/tree/main/0029-divide-two-integers/) | Medium |
 <!---LeetCode Topics End-->
