@@ -152,6 +152,7 @@ Solutions are automatically synced upon acceptance and organized by problem numb
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/K-Prajal/leetcode-solutions/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
+| [0278-first-bad-version](https://github.com/K-Prajal/leetcode-solutions/tree/main/0278-first-bad-version/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -255,4 +256,8 @@ Solutions are automatically synced upon acceptance and organized by problem numb
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1791-find-center-of-star-graph](https://github.com/K-Prajal/leetcode-solutions/tree/main/1791-find-center-of-star-graph/) | Easy |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/K-Prajal/leetcode-solutions/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
